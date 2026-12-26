@@ -5,7 +5,7 @@ import { SITE_CONFIG, getCallUrl } from "@/config/site";
 import { PRODUCT_CATEGORIES } from "@/data/products";
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
+  const currentYear = 2026;
 
   const localBusinessSchema = {
     "@context": "https://schema.org",
@@ -13,7 +13,10 @@ export default function Footer() {
     name: SITE_CONFIG.name,
     url: SITE_CONFIG.baseUrl,
     logo: `${SITE_CONFIG.baseUrl}/logo.png`,
-    telephone: [`+91-${SITE_CONFIG.phoneRaw}`, `+91-${SITE_CONFIG.secondaryPhoneRaw}`],
+    telephone: [
+      `+91-${SITE_CONFIG.phoneRaw}`,
+      `+91-${SITE_CONFIG.secondaryPhoneRaw}`,
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE_CONFIG.address.street,
@@ -58,7 +61,10 @@ export default function Footer() {
             </p>
 
             <div className="mt-5 inline-flex items-center gap-2 border border-stone-300 bg-white px-3.5 py-2 text-xs font-medium text-ayurved-ink">
-              <ShieldCheck className="h-4 w-4 text-ayurved-maroon shrink-0" aria-hidden="true" />
+              <ShieldCheck
+                className="h-4 w-4 text-ayurved-maroon shrink-0"
+                aria-hidden="true"
+              />
               <span>100% Pure &amp; Lab-Tested Classical Herbs</span>
             </div>
           </div>
@@ -91,27 +97,42 @@ export default function Footer() {
             <div className="mt-2 h-[1.5px] w-8 bg-ayurved-maroon" />
             <ul className="mt-5 space-y-2.5 text-sm text-ayurved-muted">
               <li>
-                <Link href="/product" className="hover:text-ayurved-maroon transition-colors">
+                <Link
+                  href="/product"
+                  className="hover:text-ayurved-maroon transition-colors"
+                >
                   Shop All
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="hover:text-ayurved-maroon transition-colors">
+                <Link
+                  href="/blog"
+                  className="hover:text-ayurved-maroon transition-colors"
+                >
                   Ayurveda Guide
                 </Link>
               </li>
               <li>
-                <Link href="/#faqs" className="hover:text-ayurved-maroon transition-colors">
+                <Link
+                  href="/#faqs"
+                  className="hover:text-ayurved-maroon transition-colors"
+                >
                   FAQs
                 </Link>
               </li>
               <li>
-                <Link href="/privacy-policy" className="hover:text-ayurved-maroon transition-colors">
+                <Link
+                  href="/privacy-policy"
+                  className="hover:text-ayurved-maroon transition-colors"
+                >
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="hover:text-ayurved-maroon transition-colors">
+                <Link
+                  href="/terms"
+                  className="hover:text-ayurved-maroon transition-colors"
+                >
                   Terms &amp; Conditions
                 </Link>
               </li>
@@ -127,7 +148,10 @@ export default function Footer() {
 
             <address className="mt-5 space-y-4 not-italic text-sm text-ayurved-muted">
               <div className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-ayurved-maroon" aria-hidden="true" />
+                <MapPin
+                  className="mt-0.5 h-4 w-4 shrink-0 text-ayurved-maroon"
+                  aria-hidden="true"
+                />
                 <p className="leading-relaxed">
                   {SITE_CONFIG.address.street},<br />
                   {SITE_CONFIG.address.city}, {SITE_CONFIG.address.state}
@@ -135,7 +159,10 @@ export default function Footer() {
               </div>
 
               <div className="flex items-start gap-2.5">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-ayurved-maroon" aria-hidden="true" />
+                <Phone
+                  className="mt-0.5 h-4 w-4 shrink-0 text-ayurved-maroon"
+                  aria-hidden="true"
+                />
                 <div className="flex flex-col space-y-1">
                   <a
                     href={getCallUrl(SITE_CONFIG.phoneRaw)}
@@ -173,7 +200,10 @@ export default function Footer() {
             © {currentYear} {SITE_CONFIG.name}. All rights reserved.
           </p>
           <div className="flex items-center gap-4 text-stone-200/90">
-            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+            <Link
+              href="/privacy-policy"
+              className="hover:text-white transition-colors"
+            >
               Privacy Policy
             </Link>
             <span className="text-stone-400/60">|</span>
