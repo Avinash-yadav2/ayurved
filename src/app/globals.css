@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ayurved-maroon: #7A1C1C;
+  --color-ayurved-maroon-dark: #5A1313;
+  --color-ayurved-gold: #B88A2E;
+  --color-ayurved-ivory: #FAF8F4;
+  --color-ayurved-ink: #1F1B18;
+  --color-ayurved-muted: #665E57;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--color-ayurved-ink);
+  -webkit-font-smoothing: antialiased;
+}
